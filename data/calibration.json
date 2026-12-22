@@ -1,0 +1,30 @@
+{
+  "dev": {
+    "jpn_Jpan": {
+      "total": 8961,
+      "ja": 1875
+    },
+    "zho_Hans": {
+      "total": 9904,
+      "ja": 61
+    },
+    "zho_Hant": {
+      "total": 9520,
+      "ja": 67
+    }
+  },
+  "devtest": {
+    "jpn_Jpan": {
+      "total": 9457,
+      "ja": 1838
+    },
+    "zho_Hans": {
+      "total": 10255,
+      "ja": 76
+    },
+    "zho_Hant": {
+      "total": 9979,
+      "ja": 80
+    }
+  }
+}

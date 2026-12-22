@@ -9,3 +9,5 @@ Unihan is downloaded separately. Generated candidate files contain upstream fiel
 ## Kokuji Pinyin Data
 
 https://github.com/21d4e/kokuji-pinyin-data, commit 9148d3e6e6ba3d5b7a9ce3354bf937c89d76269c. MIT, Copyright (c) 2024 Tama. Used locally for cross-checking. Underlying dictionary rights are not established by the repository license. No workbook or derived review queue is distributed.
+
+FrequencyWords 2018 (https://github.com/hermitdave/FrequencyWords), revision 525f9b560de45753a5ea01069454e72e9aa541c6, based on OpenSubtitles2018. Upstream README specifies MIT for code and CC BY-SA 4.0 for content (https://creativecommons.org/licenses/by-sa/4.0/). Used locally for frequency research; no source lists or derived frequency tables are distributed in this repository. Redistribution terms for derived results must be assessed before publication.

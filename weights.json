@@ -1,0 +1,11 @@
+{
+  "verified_exclusive": 0,
+  "registration_only": 0.02,
+  "assigned_reading_only": 0.05,
+  "dictionary_without_usage": 0.1,
+  "rare_chinese_usage": 0.25,
+  "weak_japanese_specificity": 0.5,
+  "strong_japanese_candidate": 0.1,
+  "shared_or_chinese": 1,
+  "unresolved": 1
+}

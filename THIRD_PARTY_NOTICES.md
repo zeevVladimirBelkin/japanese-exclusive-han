@@ -1,0 +1,11 @@
+# Third-party sources
+
+Unicode Unihan 17.0.0: https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip
+
+Unicode License v3: https://www.unicode.org/license.txt
+
+Unihan is downloaded separately. Generated candidate files contain upstream fields and must retain Unicode notices if distributed. No external kokuji lists have been imported; their redistribution rights remain under review.
+
+## Kokuji Pinyin Data
+
+https://github.com/21d4e/kokuji-pinyin-data, commit 9148d3e6e6ba3d5b7a9ce3354bf937c89d76269c. MIT, Copyright (c) 2024 Tama. Used locally for cross-checking. Underlying dictionary rights are not established by the repository license. No workbook or derived review queue is distributed.
